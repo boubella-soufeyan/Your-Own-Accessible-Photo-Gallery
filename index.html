@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="addTabFocus()">
+  <header>
+    <h1>Light &amp; Landscape Gallery</h1>
+    <p>Hover over a photo or move to it with the Tab key to see it enlarged below.</p>
+  </header>
+
+  <main>
+    <h2>Preview</h2>
+    <section id="preview" aria-live="polite" aria-label="Photo preview">
+      <img id="previewImg" src="images/mountains.jpg"
+           alt="Layered purple mountain ridges under an orange sunrise sky">
+      <p id="previewCaption">Mountains at sunrise</p>
+    </section>
+
+    <h2>Photos</h2>
+    <section id="gallery" aria-label="Photo thumbnails">
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/mountains.jpg" alt="Layered purple mountain ridges under an orange sunrise sky">
+        <figcaption>Mountains at sunrise</figcaption>
+      </figure>
+
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/ocean.jpg" alt="Blue ocean waves rolling toward the shore beneath a pale sun">
+        <figcaption>Ocean waves</figcaption>
+      </figure>
+
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/forest.jpg" alt="Rows of dark green pine trees in a misty forest">
+        <figcaption>Pine forest</figcaption>
+      </figure>
+
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/desert.jpg" alt="Orange sand dunes beneath a glowing desert sun">
+        <figcaption>Desert dunes</figcaption>
+      </figure>
+
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/night.jpg" alt="Crescent moon and many stars above dark hills at night">
+        <figcaption>Starry night</figcaption>
+      </figure>
+
+      <figure onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+        <img src="images/city.jpg" alt="City skyline at dusk with lit windows in tall buildings">
+        <figcaption>City at dusk</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Images are original illustrations created for this project.</p>
+  </footer>
+</body>
+</html>
